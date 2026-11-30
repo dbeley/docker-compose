@@ -54,6 +54,7 @@ docker compose up -d # run
 - **Navidrome** – Subsonic-compatible music server
 - **Paperless-NGX** – document management
 - **Shaarli** – minimalist bookmarking service
+- **[SiteWatcher](sitewatcher)** – website uptime, TLS and domain expiry monitoring
 - **slskd** – Soulseek file sharing client
 - **Wallabag** – read-it-later service
 - **Watchtower** – automatic container updater
